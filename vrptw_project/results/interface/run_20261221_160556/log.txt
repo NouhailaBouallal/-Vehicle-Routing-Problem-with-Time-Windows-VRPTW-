@@ -1,0 +1,11 @@
+Instance : c1_10_1 | clients : 1000 | tailles : [1000] | algorithmes : Nearest Neighbor (NN), Greedy (EDD), NN + 2-opt, Recuit Simule (SA), Algorithme Genetique (GA), Colonies de Fourmis (ACO)
+
+===== 1000 clients =====
+Nearest Neighbor (NN)        veh=166  dist= 100119.33  temps=    1.15s  
+Greedy (EDD)                 veh=107  dist=  61134.26  temps=    0.11s  
+NN + 2-opt                   veh=166  dist= 100119.33  temps=    0.01s  
+Recuit Simule (SA)           veh=107  dist=  59815.83  temps=    2.44s  
+Algorithme Genetique (GA)    veh=107  dist=  61134.26  temps=    5.84s  
+Colonies de Fourmis (ACO)    veh=159  dist=  95028.40  temps=   31.01s  
+
+TERMINE

@@ -1,0 +1,15 @@
+Instance : c1_10_1 | clients : 1000 | tailles : [1000] | algorithmes : Force Brute, Branch & Bound, Programmation Dynamique, MILP (HiGHS), Nearest Neighbor (NN), Greedy (EDD), NN + 2-opt, Recuit Simule (SA), Algorithme Genetique (GA), Colonies de Fourmis (ACO)
+
+===== 1000 clients =====
+Force Brute                  saute (n=1000 > 8 : explosion combinatoire)
+Branch & Bound               saute (n=1000 > 20 : explosion combinatoire)
+Programmation Dynamique      saute (n=1000 > 12 : explosion combinatoire)
+MILP (HiGHS)                 saute (n=1000 > 15 : explosion combinatoire)
+Nearest Neighbor (NN)        veh=166  dist= 100119.33  temps=    1.40s  
+Greedy (EDD)                 veh=107  dist=  61134.26  temps=    0.14s  
+NN + 2-opt                   veh=166  dist= 100119.33  temps=    0.01s  
+Recuit Simule (SA)           veh=107  dist=  59815.83  temps=    3.23s  
+Algorithme Genetique (GA)    veh=107  dist=  61134.26  temps=    7.64s  
+Colonies de Fourmis (ACO)    veh=163  dist=  98110.51  temps=   30.31s  
+
+TERMINE

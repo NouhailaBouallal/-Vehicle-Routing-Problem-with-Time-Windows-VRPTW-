@@ -1,0 +1,37 @@
+family,method,category,nb_instances,dist_mean,gap_vs_opt_mean_pct,veh_mean,all_feasible,time_mean_s
+C1,Algorithme Génétique (GA),Métaheuristique,10,1697.152,0.0,3.5,True,0.0661
+C1,Branch & Bound,Exacte,10,1697.152,0.0,3.5,True,0.0389
+C1,Greedy (EDD),Heuristique,10,2215.108,31.55,3.4,True,0.0
+C1,Nearest Neighbor (NN),Heuristique,10,2418.871,42.272,4.5,True,0.0001
+C1,Programmation Dynamique,Exacte,10,1697.152,0.0,3.5,True,0.0021
+C1,Recuit Simulé (SA),Métaheuristique,10,1706.239,0.518,3.4,True,0.0388
+C2,Algorithme Génétique (GA),Métaheuristique,10,1527.277,4.525,2.8,True,0.064
+C2,Branch & Bound,Exacte,10,1462.608,0.0,2.7,True,0.0642
+C2,Greedy (EDD),Heuristique,10,2136.579,46.386,1.6,True,0.0
+C2,Nearest Neighbor (NN),Heuristique,10,2304.181,57.231,3.1,True,0.0001
+C2,Programmation Dynamique,Exacte,10,1462.608,0.0,2.7,True,0.006
+C2,Recuit Simulé (SA),Métaheuristique,10,1613.949,9.947,1.6,True,0.0436
+R1,Algorithme Génétique (GA),Métaheuristique,10,2171.072,0.63,3.6,True,0.0653
+R1,Branch & Bound,Exacte,10,2159.656,0.0,3.6,True,0.0265
+R1,Greedy (EDD),Heuristique,10,2533.452,17.897,3.8,True,0.0
+R1,Nearest Neighbor (NN),Heuristique,10,2211.904,2.448,3.6,True,0.0001
+R1,Programmation Dynamique,Exacte,10,2159.656,0.0,3.6,True,0.0022
+R1,Recuit Simulé (SA),Métaheuristique,10,2171.072,0.63,3.6,True,0.037
+R2,Algorithme Génétique (GA),Métaheuristique,10,1367.792,1.211,2.2,True,0.068
+R2,Branch & Bound,Exacte,10,1350.452,0.0,2.0,True,0.039
+R2,Greedy (EDD),Heuristique,10,1900.04,42.164,1.0,True,0.0
+R2,Nearest Neighbor (NN),Heuristique,10,1622.21,18.464,3.0,True,0.0002
+R2,Programmation Dynamique,Exacte,10,1350.452,0.0,2.0,True,0.0082
+R2,Recuit Simulé (SA),Métaheuristique,10,1544.816,12.828,1.2,True,0.0462
+RC1,Algorithme Génétique (GA),Métaheuristique,10,1412.145,0.702,2.8,True,0.065
+RC1,Branch & Bound,Exacte,10,1401.448,0.0,2.6,True,0.0306
+RC1,Greedy (EDD),Heuristique,10,1911.475,35.905,2.6,True,0.0
+RC1,Nearest Neighbor (NN),Heuristique,10,1885.107,34.252,2.6,True,0.0001
+RC1,Programmation Dynamique,Exacte,10,1401.448,0.0,2.6,True,0.0033
+RC1,Recuit Simulé (SA),Métaheuristique,10,1422.352,1.988,2.6,True,0.0402
+RC2,Algorithme Génétique (GA),Métaheuristique,10,1291.935,3.677,2.0,True,0.0638
+RC2,Branch & Bound,Exacte,10,1245.571,0.0,1.8,True,0.0357
+RC2,Greedy (EDD),Heuristique,10,1696.228,35.473,1.0,True,0.0
+RC2,Nearest Neighbor (NN),Heuristique,10,1637.862,30.057,2.0,True,0.0001
+RC2,Programmation Dynamique,Exacte,10,1245.571,0.0,1.8,True,0.0069
+RC2,Recuit Simulé (SA),Métaheuristique,10,1371.937,9.077,1.6,True,0.0444

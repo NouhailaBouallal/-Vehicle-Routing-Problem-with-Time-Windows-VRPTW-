@@ -1,0 +1,9 @@
+instance,family,n_customers,method,category,num_vehicles,total_distance,total_duration,total_wait_time,tw_compliance_pct,feasible,time_s,status,gap_vs_opt_pct
+PPTX_8_clients,PPTX,8,Branch & Bound,Exacte,2,100.3,324.2,43.6,100.0,True,0.1393,Optimal global,0.0
+PPTX_8_clients,PPTX,8,Programmation Dynamique,Exacte,2,100.3,324.2,43.6,100.0,True,0.0041,Optimal global,0.0
+PPTX_8_clients,PPTX,8,Nearest Neighbor (NN),Heuristique,2,110.3,343.0,42.4,100.0,True,0.0001,,9.97
+PPTX_8_clients,PPTX,8,Greedy (EDD),Heuristique,2,133.1,377.0,30.8,100.0,True,0.0,,32.7
+PPTX_8_clients,PPTX,8,Recuit Simulé (SA),Métaheuristique,2,105.5,306.2,15.2,100.0,True,0.0592,,5.18
+PPTX_8_clients,PPTX,8,Algorithme Génétique (GA),Métaheuristique,2,105.5,306.2,15.2,100.0,True,0.1197,,5.18
+PPTX_8_clients,PPTX,8,NN + 2-opt [Bonus PPTX],Bonus,2,107.9,353.0,57.2,100.0,True,0.0001,,7.58
+PPTX_8_clients,PPTX,8,MILP (HiGHS) [Bonus],Bonus,2,100.3,324.2,43.6,100.0,True,0.3397,Optimal global,0.0

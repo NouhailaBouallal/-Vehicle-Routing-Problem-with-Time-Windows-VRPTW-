@@ -1,0 +1,25 @@
+instance,family,n_customers,method,category,num_vehicles,total_distance,total_duration,total_wait_time,tw_compliance_pct,feasible,time_s,Instance,Famille,Taille
+c1_10_1,C1,1000,Nearest Neighbor (NN),Heuristique,166,100119.33,223491.88,33372.56,100.0,True,1.7168,C1_10_1,C1,1000
+c1_10_1,C1,1000,Greedy (EDD),Heuristique,107,61134.26,155163.53,4029.27,100.0,True,0.1677,C1_10_1,C1,1000
+c1_10_1,C1,1000,Recuit Simule (SA),Metaheuristique,107,59815.83,155386.31,5570.49,100.0,True,3.4217,C1_10_1,C1,1000
+c1_10_1,C1,1000,Algorithme Genetique (GA),Metaheuristique,107,61134.26,155163.53,4029.27,100.0,True,5.0844,C1_10_1,C1,1000
+c2_10_1,C2,1000,Nearest Neighbor (NN),Heuristique,109,73568.45,311539.09,147970.64,100.0,True,1.6107,C2_10_1,C2,1000
+c2_10_1,C2,1000,Greedy (EDD),Heuristique,34,24876.9,117044.77,2167.88,100.0,True,0.0255,C2_10_1,C2,1000
+c2_10_1,C2,1000,Recuit Simule (SA),Metaheuristique,34,24596.4,116986.52,2390.12,100.0,True,3.2158,C2_10_1,C2,1000
+c2_10_1,C2,1000,Algorithme Genetique (GA),Metaheuristique,34,24836.13,117004.01,2167.88,100.0,True,5.1125,C2_10_1,C2,1000
+r1_10_1,R1,1000,Nearest Neighbor (NN),Heuristique,205,113822.13,272858.36,149036.23,100.0,True,1.6363,R1_10_1,R1,1000
+r1_10_1,R1,1000,Greedy (EDD),Heuristique,109,107910.57,167566.05,49655.48,100.0,True,0.0746,R1_10_1,R1,1000
+r1_10_1,R1,1000,Recuit Simule (SA),Metaheuristique,108,105046.17,165708.59,50662.42,100.0,True,3.3806,R1_10_1,R1,1000
+r1_10_1,R1,1000,Algorithme Genetique (GA),Metaheuristique,109,107910.57,167566.05,49655.48,100.0,True,5.1007,R1_10_1,R1,1000
+r2_10_1,R2,1000,Nearest Neighbor (NN),Heuristique,127,92952.12,556839.21,453887.08,100.0,True,1.6234,R2_10_1,R2,1000
+r2_10_1,R2,1000,Greedy (EDD),Heuristique,26,102375.79,156458.64,44082.85,100.0,True,0.0306,R2_10_1,R2,1000
+r2_10_1,R2,1000,Recuit Simule (SA),Metaheuristique,127,90658.64,613241.5,512582.86,100.0,True,2.42,R2_10_1,R2,1000
+r2_10_1,R2,1000,Algorithme Genetique (GA),Metaheuristique,127,92661.36,561750.92,459089.56,100.0,True,5.1376,R2_10_1,R2,1000
+rc1_10_1,RC1,1000,Nearest Neighbor (NN),Heuristique,158,93487.16,186923.82,83436.66,100.0,True,1.5466,RC1_10_1,RC1,1000
+rc1_10_1,RC1,1000,Greedy (EDD),Heuristique,98,90886.16,128014.21,27128.05,100.0,True,0.0713,RC1_10_1,RC1,1000
+rc1_10_1,RC1,1000,Recuit Simule (SA),Metaheuristique,98,88846.62,126473.47,27626.85,100.0,True,2.5398,RC1_10_1,RC1,1000
+rc1_10_1,RC1,1000,Algorithme Genetique (GA),Metaheuristique,98,90862.53,128013.47,27150.94,100.0,True,5.0521,RC1_10_1,RC1,1000
+rc2_10_1,RC2,1000,Nearest Neighbor (NN),Heuristique,95,71455.48,368463.43,287007.95,100.0,True,2.4009,RC2_10_1,RC2,1000
+rc2_10_1,RC2,1000,Greedy (EDD),Heuristique,36,88908.31,143394.15,44485.84,100.0,True,0.0355,RC2_10_1,RC2,1000
+rc2_10_1,RC2,1000,Recuit Simule (SA),Metaheuristique,95,71455.48,368463.43,287007.95,100.0,True,3.8005,RC2_10_1,RC2,1000
+rc2_10_1,RC2,1000,Algorithme Genetique (GA),Metaheuristique,95,71330.02,368339.57,287009.55,100.0,True,5.1266,RC2_10_1,RC2,1000

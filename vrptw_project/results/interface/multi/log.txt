@@ -1,0 +1,3 @@
+Dossier : E:/books/DATA SCIENCE/System Complexe/vrptw_project_spyder/vrptw_project/data/homberger_1000 | instances : 6 | deja faites : 6 | algorithmes : Nearest Neighbor (NN), Greedy (EDD), NN + 2-opt, Recuit Simule (SA), Algorithme Genetique (GA), Colonies de Fourmis (ACO)
+
+TERMINE

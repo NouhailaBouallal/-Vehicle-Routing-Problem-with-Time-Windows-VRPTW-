@@ -1,0 +1,7 @@
+instance,family,n_customers,method,category,num_vehicles,total_distance,total_duration,total_wait_time,tw_compliance_pct,feasible,time_s,gap_vs_best_pct
+c1_10_1,C1,1000,Nearest Neighbor (NN),Heuristique,166,100119.33,223491.88,33372.56,100.0,True,0.8976,67.17
+c1_10_1,C1,1000,Greedy (EDD),Heuristique,107,61134.26,155163.53,4029.27,100.0,True,0.0814,2.08
+c1_10_1,C1,1000,Recuit Simulé (SA),Métaheuristique,107,59890.74,155541.96,5651.21,100.0,True,1.7134,0.0
+c1_10_1,C1,1000,Algorithme Génétique (GA),Métaheuristique,107,61134.26,155163.53,4029.27,100.0,True,3.5861,2.08
+c1_10_1,C1,1000,NN + 2-opt [Bonus],Bonus,166,100119.33,223491.88,33372.56,100.0,True,0.0061,67.17
+c1_10_1,C1,1000,Colonies de Fourmis (ACO) [Bonus],Bonus,163,97748.54,218353.55,30605.01,100.0,True,12.1815,63.21

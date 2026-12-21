@@ -1,0 +1,25 @@
+instance,family,n_customers,method,category,num_vehicles,total_distance,total_duration,total_wait_time,tw_compliance_pct,feasible,time_s,status,Taille
+c1_10_1_n10,C1,10,Branch & Bound,Exacte,5,2025.99,4447.77,1521.78,100.0,True,0.2006,Optimal global,10
+c1_10_1_n10,C1,10,Programmation Dynamique,Exacte,5,2025.99,4447.77,1521.78,100.0,True,0.015,Optimal global,10
+c1_10_1_n10,C1,10,MILP (HiGHS),Exacte,5,2025.99,4447.77,1521.78,100.0,True,0.0292,Optimal global,10
+c1_10_1_n10,C1,10,Nearest Neighbor (NN),Heuristique,6,2722.39,5100.62,1478.24,100.0,True,0.0002,,10
+c1_10_1_n10,C1,10,Greedy (EDD),Heuristique,5,2574.89,4561.41,1086.52,100.0,True,0.0002,,10
+c1_10_1_n10,C1,10,NN + 2-opt,Heuristique,6,2722.39,5100.62,1478.24,100.0,True,0.0,,10
+c1_10_1_n10,C1,10,Recherche locale complete,Heuristique,5,2025.99,4447.77,1521.78,100.0,True,0.002,,10
+c1_10_1_n10,C1,10,Recuit Simule (SA),Metaheuristique,5,2025.99,4447.77,1521.78,100.0,True,0.2514,,10
+c1_10_1_n10,C1,10,Algorithme Genetique (GA),Metaheuristique,5,2025.99,4447.77,1521.78,100.0,True,0.1254,,10
+c1_10_1_n10,C1,10,Colonies de Fourmis (ACO),Metaheuristique,5,2025.99,4447.77,1521.78,100.0,True,0.2668,,10
+c1_10_1_n500,C1,500,Nearest Neighbor (NN),Heuristique,116,68557.66,145672.73,32115.07,100.0,True,0.3039,,500
+c1_10_1_n500,C1,500,Greedy (EDD),Heuristique,82,53454.9,105922.89,7467.99,100.0,True,0.0259,,500
+c1_10_1_n500,C1,500,NN + 2-opt,Heuristique,116,68557.66,145672.73,32115.07,100.0,True,0.003,,500
+c1_10_1_n500,C1,500,Recherche locale complete,Heuristique,82,40717.5,103652.15,17934.65,100.0,True,1.4775,,500
+c1_10_1_n500,C1,500,Recuit Simule (SA),Metaheuristique,82,51552.77,107847.84,11295.08,100.0,True,0.7139,,500
+c1_10_1_n500,C1,500,Algorithme Genetique (GA),Metaheuristique,82,53454.9,105922.89,7467.99,100.0,True,2.5898,,500
+c1_10_1_n500,C1,500,Colonies de Fourmis (ACO),Metaheuristique,98,58718.01,125973.69,22255.68,100.0,True,20.4926,,500
+c1_10_1,C1,1000,Nearest Neighbor (NN),Heuristique,166,100119.33,223491.88,33372.56,100.0,True,1.1027,,1000
+c1_10_1,C1,1000,Greedy (EDD),Heuristique,107,61134.26,155163.53,4029.27,100.0,True,0.0992,,1000
+c1_10_1,C1,1000,NN + 2-opt,Heuristique,166,100119.33,223491.88,33372.56,100.0,True,0.0053,,1000
+c1_10_1,C1,1000,Recherche locale complete,Heuristique,106,47593.66,143054.67,5461.01,100.0,True,3.0161,,1000
+c1_10_1,C1,1000,Recuit Simule (SA),Metaheuristique,107,59815.83,155386.31,5570.49,100.0,True,2.7762,,1000
+c1_10_1,C1,1000,Algorithme Genetique (GA),Metaheuristique,107,61134.26,155163.53,4029.27,100.0,True,5.6925,,1000
+c1_10_1,C1,1000,Colonies de Fourmis (ACO),Metaheuristique,159,95028.4,216718.97,31690.57,100.0,True,30.4492,,1000

@@ -1,0 +1,19 @@
+instance,family,n_customers,method,category,num_vehicles,total_distance,total_duration,total_wait_time,tw_compliance_pct,feasible,time_s,status,Taille
+c1_10_1_n10,C1,10,Branch & Bound,Exacte,5,2025.99,4447.77,1521.78,100.0,True,0.2555,Optimal global,10
+c1_10_1_n10,C1,10,Programmation Dynamique,Exacte,5,2025.99,4447.77,1521.78,100.0,True,0.027,Optimal global,10
+c1_10_1_n10,C1,10,Nearest Neighbor (NN),Heuristique,6,2722.39,5100.62,1478.24,100.0,True,0.0006,,10
+c1_10_1_n10,C1,10,Greedy (EDD),Heuristique,5,2574.89,4561.41,1086.52,100.0,True,0.0002,,10
+c1_10_1_n10,C1,10,Recuit Simule (SA),Metaheuristique,5,2025.99,4447.77,1521.78,100.0,True,0.7844,,10
+c1_10_1_n10,C1,10,Algorithme Genetique (GA),Metaheuristique,5,2025.99,4447.77,1521.78,100.0,True,0.1758,,10
+c1_10_1_n100,C1,100,Nearest Neighbor (NN),Heuristique,36,21098.17,42232.52,12134.35,100.0,True,0.0134,,100
+c1_10_1_n100,C1,100,Greedy (EDD),Heuristique,23,17203.24,28956.42,2753.18,100.0,True,0.0066,,100
+c1_10_1_n100,C1,100,Recuit Simule (SA),Metaheuristique,23,14041.24,29221.3,6180.06,100.0,True,0.4511,,100
+c1_10_1_n100,C1,100,Algorithme Genetique (GA),Metaheuristique,27,15552.0,32058.27,7506.27,100.0,True,1.0471,,100
+c1_10_1_n500,C1,500,Nearest Neighbor (NN),Heuristique,116,68557.66,145672.73,32115.07,100.0,True,0.6858,,500
+c1_10_1_n500,C1,500,Greedy (EDD),Heuristique,82,53454.9,105922.89,7467.99,100.0,True,0.0716,,500
+c1_10_1_n500,C1,500,Recuit Simule (SA),Metaheuristique,82,51552.77,107847.84,11295.08,100.0,True,2.0739,,500
+c1_10_1_n500,C1,500,Algorithme Genetique (GA),Metaheuristique,82,53454.9,105922.89,7467.99,100.0,True,5.8929,,500
+c1_10_1,C1,1000,Nearest Neighbor (NN),Heuristique,166,100119.33,223491.88,33372.56,100.0,True,2.4139,,1000
+c1_10_1,C1,1000,Greedy (EDD),Heuristique,107,61134.26,155163.53,4029.27,100.0,True,0.3018,,1000
+c1_10_1,C1,1000,Recuit Simule (SA),Metaheuristique,107,59815.83,155386.31,5570.49,100.0,True,5.3217,,1000
+c1_10_1,C1,1000,Algorithme Genetique (GA),Metaheuristique,107,61134.26,155163.53,4029.27,100.0,True,10.9986,,1000

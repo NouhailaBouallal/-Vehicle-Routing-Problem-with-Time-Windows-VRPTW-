@@ -1,0 +1,42 @@
+Instance : c1_10_1 | clients : 1000 | tailles : [10, 500, 1000] | algorithmes : Force Brute, Branch & Bound, Programmation Dynamique, MILP (HiGHS), Nearest Neighbor (NN), Greedy (EDD), NN + 2-opt, Recherche locale complete, Recuit Simule (SA), Algorithme Genetique (GA), Colonies de Fourmis (ACO)
+
+===== 10 clients =====
+Force Brute                  saute (n=10 > 8 : explosion combinatoire)
+Branch & Bound               veh=  5  dist=   2025.99  temps=    0.20s  Optimal global
+Programmation Dynamique      veh=  5  dist=   2025.99  temps=    0.02s  Optimal global
+MILP (HiGHS)                 veh=  5  dist=   2025.99  temps=    0.03s  Optimal global
+Nearest Neighbor (NN)        veh=  6  dist=   2722.39  temps=    0.00s  
+Greedy (EDD)                 veh=  5  dist=   2574.89  temps=    0.00s  
+NN + 2-opt                   veh=  6  dist=   2722.39  temps=    0.00s  
+Recherche locale complete    veh=  5  dist=   2025.99  temps=    0.00s  
+Recuit Simule (SA)           veh=  5  dist=   2025.99  temps=    0.25s  
+Algorithme Genetique (GA)    veh=  5  dist=   2025.99  temps=    0.13s  
+Colonies de Fourmis (ACO)    veh=  5  dist=   2025.99  temps=    0.27s  
+
+===== 500 clients =====
+Force Brute                  saute (n=500 > 8 : explosion combinatoire)
+Branch & Bound               saute (n=500 > 20 : explosion combinatoire)
+Programmation Dynamique      saute (n=500 > 12 : explosion combinatoire)
+MILP (HiGHS)                 saute (n=500 > 15 : explosion combinatoire)
+Nearest Neighbor (NN)        veh=116  dist=  68557.66  temps=    0.30s  
+Greedy (EDD)                 veh= 82  dist=  53454.90  temps=    0.03s  
+NN + 2-opt                   veh=116  dist=  68557.66  temps=    0.00s  
+Recherche locale complete    veh= 82  dist=  40717.50  temps=    1.48s  
+Recuit Simule (SA)           veh= 82  dist=  51552.77  temps=    0.71s  
+Algorithme Genetique (GA)    veh= 82  dist=  53454.90  temps=    2.59s  
+Colonies de Fourmis (ACO)    veh= 98  dist=  58718.01  temps=   20.49s  
+
+===== 1000 clients =====
+Force Brute                  saute (n=1000 > 8 : explosion combinatoire)
+Branch & Bound               saute (n=1000 > 20 : explosion combinatoire)
+Programmation Dynamique      saute (n=1000 > 12 : explosion combinatoire)
+MILP (HiGHS)                 saute (n=1000 > 15 : explosion combinatoire)
+Nearest Neighbor (NN)        veh=166  dist= 100119.33  temps=    1.10s  
+Greedy (EDD)                 veh=107  dist=  61134.26  temps=    0.10s  
+NN + 2-opt                   veh=166  dist= 100119.33  temps=    0.01s  
+Recherche locale complete    veh=106  dist=  47593.66  temps=    3.02s  
+Recuit Simule (SA)           veh=107  dist=  59815.83  temps=    2.78s  
+Algorithme Genetique (GA)    veh=107  dist=  61134.26  temps=    5.69s  
+Colonies de Fourmis (ACO)    veh=159  dist=  95028.40  temps=   30.45s  
+
+TERMINE

@@ -1,0 +1,16 @@
+instance,n_customers,method,category,distance,num_vehicles,explored,time_s,status
+c1_10_1_n5,5,Branch & Bound,Exacte,1121.09,3,142,0.00058,Optimal global
+c1_10_1_n5,5,Programmation Dynamique,Exacte,1121.09,3,13,0.00017,Optimal global
+c1_10_1_n5,5,Force Brute,Bonus,1121.09,3,120,0.00293,Optimal global
+c1_10_1_n6,6,Branch & Bound,Exacte,1574.57,4,366,0.0016,Optimal global
+c1_10_1_n6,6,Programmation Dynamique,Exacte,1574.57,4,15,0.00029,Optimal global
+c1_10_1_n6,6,Force Brute,Bonus,1574.57,4,720,0.02078,Optimal global
+c1_10_1_n7,7,Branch & Bound,Exacte,1651.98,4,1018,0.00489,Optimal global
+c1_10_1_n7,7,Programmation Dynamique,Exacte,1651.98,4,19,0.00047,Optimal global
+c1_10_1_n7,7,Force Brute,Bonus,1651.98,4,5040,0.17658,Optimal global
+c1_10_1_n8,8,Branch & Bound,Exacte,1981.08,5,2849,0.01545,Optimal global
+c1_10_1_n8,8,Programmation Dynamique,Exacte,1981.08,5,23,0.00104,Optimal global
+c1_10_1_n9,9,Branch & Bound,Exacte,1981.1,5,6972,0.04059,Optimal global
+c1_10_1_n9,9,Programmation Dynamique,Exacte,1981.1,5,27,0.00276,Optimal global
+c1_10_1_n10,10,Branch & Bound,Exacte,2025.99,5,18955,0.11632,Optimal global
+c1_10_1_n10,10,Programmation Dynamique,Exacte,2025.99,5,35,0.00858,Optimal global
